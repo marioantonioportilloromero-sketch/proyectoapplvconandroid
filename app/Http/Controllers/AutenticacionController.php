@@ -20,13 +20,13 @@ class AutenticacionController extends Controller
         if (!$usuario || $usuario->contraseña !== $request->contraseña) {
             return response()->json([
                 'exito' => false,
-                'mensaje' => 'Credenciales inválidas',
+                'mensaje' => 'Credenciales invalidas',
             ], 401);
         }
 
         return response()->json([
             'exito' => true,
-            'mensaje' => 'Inicio de sesión exitoso',
+            'mensaje' => 'Inicio de sesion exitoso',
             'usuario' => $usuario,
         ]);
     }
